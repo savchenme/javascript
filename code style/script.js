@@ -16,9 +16,7 @@ const person = {name: 'Alice', age: 30};
 
 if (person.age > 18) {
   console.log('Adult');
-}
-
-else {
+} else {
   console.log('Minor');
 }
 
@@ -31,13 +29,13 @@ else {
 }
 let d = x(5, 10);  */
 
-function items(a, b) {
-  let item1 = a * b;
-  return item1;
+function multiplyValues(a, b) {
+  let product = a * b;
+  return product;
 } 
 
-let item2 = items(5, 10);
-console.log(item2);
+let result = multiplyValues(5, 10);
+console.log(result);
 
 // 3 задание
 // Убедитесь, что в коде используется единый стиль оформления. В следующем коде присутствуют смешанные стили кавычек,
@@ -49,8 +47,8 @@ const total = price['apple'] + price["banana"] + price.orange;
 function calculateTotal(items) {
   return items.reduce(function(total, item) {return total + item.price; }, 0); } 
 */
-const items = ["apple", "banana", "orange"];
-const prices = { apple: 1, banana: 2, orange: 3 };
+const items = ['apple', 'banana', 'orange'];
+const price = { apple: 1, banana: 2, orange: 3 };
 
 function calculateTotal(items) {
   return items.reduce(function(total, item) {
